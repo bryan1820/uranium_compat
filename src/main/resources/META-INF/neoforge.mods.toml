@@ -1,0 +1,35 @@
+modLoader="javafml"
+loaderVersion="[1,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="uranium_compat"
+version="1.0.0"
+displayName="Uranium Compat"
+authors="guillaume, MCreator"
+description='''Add Compat Between tag Uranium Ingot and Recipe of Fluidizer of Extreme Reactor
+
+Fluidizer Recipe
+
+Needed for your modpack ? no problem ;)'''
+
+[[dependencies.uranium_compat]]
+    modId="neoforge"
+    type="required"
+    versionRange="[21.1.65,)"
+    ordering="AFTER"
+    side="BOTH"
+
+[[dependencies.uranium_compat]]
+    modId="minecraft"
+    type="required"
+    versionRange="[1.21.1]"
+    ordering="AFTER"
+    side="BOTH"
+
+[[dependencies.uranium_compat]]
+    modId="bigreactors"
+    type="required"
+    versionRange="[0,)"
+    ordering="NONE"
+    side="BOTH"
